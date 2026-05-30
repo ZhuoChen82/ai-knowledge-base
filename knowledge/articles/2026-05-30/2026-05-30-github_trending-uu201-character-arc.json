@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-30-github-trending-uu201-character-arc",
+  "title": "uu201 / character-arc",
+  "source": "github_trending",
+  "source_url": "https://github.com/uu201/character-arc",
+  "collected_at": "2026-05-30T12:59:17Z",
+  "published_at": null,
+  "summary": "AI 小说创作桌面工作流应用。",
+  "key_points": [
+    "TypeScript 项目，描述覆盖 project settings、character relationships、plot outline、chapters。",
+    "原始 summary 提到多模型协作，适合长文本创作工作流。",
+    "137 stars、15 forks、4 open issues，近期有更新。"
+  ],
+  "tags": [
+    "creative-writing",
+    "desktop-app",
+    "multi-model",
+    "typescript",
+    "ai-writing"
+  ],
+  "category": "creative_writing",
+  "language": "TypeScript",
+  "importance_score": 6,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 137,
+    "forks": 15,
+    "open_issues": 4,
+    "repository": "uu201/character-arc",
+    "verification_status": "raw_collected",
+    "score_reason": "产品化场景完整，但偏应用层；技术壁垒和模型协作质量需进一步评估。"
+  }
+}

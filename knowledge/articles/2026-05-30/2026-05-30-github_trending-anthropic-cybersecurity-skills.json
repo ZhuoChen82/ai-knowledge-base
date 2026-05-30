@@ -1,0 +1,38 @@
+{
+  "id": "2026-05-30-github-trending-anthropic-cybersecurity-skills",
+  "title": "mukul975 / Anthropic-Cybersecurity-Skills",
+  "source": "github_trending",
+  "source_url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+  "collected_at": "2026-05-30T00:00:00Z",
+  "published_at": null,
+  "summary": "Anthropic-Cybersecurity-Skills 是面向 AI Agent 的网络安全技能集合，并映射 MITRE ATT&CK、NIST CSF、MITRE ATLAS 等框架。",
+  "key_points": [
+    "把安全框架映射到 Agent skill 体系，结构化程度较高。",
+    "覆盖 MITRE ATT&CK、NIST CSF、MITRE ATLAS 等主流安全框架。",
+    "适合研究 AI Agent 在安全分析、防御和合规场景中的能力组织方式。",
+    "涉及网络安全主题，后续分发和整理需要严格避免操作性攻击内容。"
+  ],
+  "tags": [
+    "agent",
+    "cybersecurity",
+    "skills",
+    "mitre",
+    "ai-safety"
+  ],
+  "category": "agent_security",
+  "language": "Python",
+  "importance_score": 7,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 12278,
+    "forks": 1416,
+    "stars_this_week": 5241,
+    "repository": "mukul975/Anthropic-Cybersecurity-Skills",
+    "verification_status": "needs_review",
+    "score_reason": "项目对 Agent 安全能力建设有参考价值，但安全主题存在误用风险，需要进一步区分防御知识与攻击操作细节。"
+  }
+}

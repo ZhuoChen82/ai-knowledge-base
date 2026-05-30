@@ -1,0 +1,38 @@
+{
+  "id": "2026-05-30-github-trending-understand-anything",
+  "title": "Lum1104 / Understand-Anything",
+  "source": "github_trending",
+  "source_url": "https://github.com/Lum1104/Understand-Anything",
+  "collected_at": "2026-05-30T00:00:00Z",
+  "published_at": null,
+  "summary": "Understand-Anything 聚焦代码库理解，将代码结构转化为可探索、可搜索、可提问的知识图谱，直接服务于 AI 编程工具和 Agent 工作流。",
+  "key_points": [
+    "面向代码库理解这一高频 AI 编程痛点，场景明确。",
+    "通过知识图谱组织代码上下文，有助于降低大模型理解复杂项目的成本。",
+    "适配多个主流 AI 编程工具，具备较强生态连接能力。",
+    "本周新增 stars 极高，说明开发者对 Agent 上下文基础设施需求强烈。"
+  ],
+  "tags": [
+    "agent",
+    "code-understanding",
+    "knowledge-graph",
+    "developer-tools",
+    "llm"
+  ],
+  "category": "code_understanding",
+  "language": "TypeScript",
+  "importance_score": 9,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 45045,
+    "forks": 3613,
+    "stars_this_week": 26685,
+    "repository": "Lum1104/Understand-Anything",
+    "verification_status": "verified",
+    "score_reason": "该项目击中了 AI 编程的关键瓶颈：代码上下文理解。如果实现质量稳定，可能成为 Agent 工具链中的重要基础设施。"
+  }
+}

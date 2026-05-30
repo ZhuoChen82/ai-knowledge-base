@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-30-github-trending-aa0101181514-tw-legal-rag",
+  "title": "aa0101181514 / tw-legal-rag",
+  "source": "github_trending",
+  "source_url": "https://github.com/aa0101181514/tw-legal-rag",
+  "collected_at": "2026-05-30T12:59:17Z",
+  "published_at": null,
+  "summary": "台湾裁判文书语义检索与引用核验 CLI。",
+  "key_points": [
+    "Python 项目，描述包含 semantic Taiwan legal judgment retrieval 和 citation checking。",
+    "支持用户自带 LLM，原始 summary 提到 ChatGPT、Claude 或 Gemini。",
+    "141 stars、20 forks、8 open issues，垂直法律 RAG 场景明确。"
+  ],
+  "tags": [
+    "legal-rag",
+    "citation-checking",
+    "semantic-search",
+    "python",
+    "cli"
+  ],
+  "category": "legal_rag",
+  "language": "Python",
+  "importance_score": 7,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 141,
+    "forks": 20,
+    "open_issues": 8,
+    "repository": "aa0101181514/tw-legal-rag",
+    "verification_status": "raw_collected",
+    "score_reason": "法律 RAG 和引用核验具备明确落地价值；地域和语料范围较窄，需关注准确性与合规性。"
+  }
+}

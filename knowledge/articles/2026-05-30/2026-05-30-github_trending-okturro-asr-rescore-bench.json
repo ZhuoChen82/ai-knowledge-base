@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-30-github-trending-okturro-asr-rescore-bench",
+  "title": "okturro / asr-rescore-bench",
+  "source": "github_trending",
+  "source_url": "https://github.com/okturro/asr-rescore-bench",
+  "collected_at": "2026-05-30T12:59:17Z",
+  "published_at": null,
+  "summary": "评测 LLM 语音识别候选重排序效果。",
+  "key_points": [
+    "Python 项目，描述为 LLM-based ASR n-best rescoring benchmark。",
+    "222 stars，forks、issues、时间字段缺失，待补充核验。",
+    "连接 ASR n-best 结果与 LLM 重排序，场景边界较清晰。"
+  ],
+  "tags": [
+    "asr",
+    "benchmark",
+    "llm",
+    "speech",
+    "rescoring"
+  ],
+  "category": "benchmark",
+  "language": "Python",
+  "importance_score": 6,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 222,
+    "forks": null,
+    "open_issues": null,
+    "repository": "okturro/asr-rescore-bench",
+    "verification_status": "needs_enrichment",
+    "score_reason": "语音与 LLM 结合有应用价值，但原始信息不足以判断成熟度和可复现性。"
+  }
+}

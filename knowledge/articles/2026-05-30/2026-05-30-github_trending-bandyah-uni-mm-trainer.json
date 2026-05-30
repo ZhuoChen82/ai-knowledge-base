@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-30-github-trending-bandyah-uni-mm-trainer",
+  "title": "bandyah / uni-mm-trainer",
+  "source": "github_trending",
+  "source_url": "https://github.com/bandyah/uni-mm-trainer",
+  "collected_at": "2026-05-30T12:59:17Z",
+  "published_at": null,
+  "summary": "小型多模态 LLM 训练库。",
+  "key_points": [
+    "Python 项目，描述为 training multimodal LLMs 的小型库。",
+    "224 stars，forks、issues、创建和更新时间字段缺失，待补充核验。",
+    "topics 为空，训练框架、模型支持范围和数据接口仍需进一步确认。"
+  ],
+  "tags": [
+    "multimodal",
+    "llm-training",
+    "python",
+    "mlops",
+    "research-tools"
+  ],
+  "category": "model_training",
+  "language": "Python",
+  "importance_score": 6,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 224,
+    "forks": null,
+    "open_issues": null,
+    "repository": "bandyah/uni-mm-trainer",
+    "verification_status": "needs_enrichment",
+    "score_reason": "多模态训练方向有价值，但当前原始字段不足，短期采用判断不宜过高。"
+  }
+}

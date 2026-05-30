@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-30-github-trending-gordensun-gordenpptskill",
+  "title": "GordenSun / GordenPPTSkill",
+  "source": "github_trending",
+  "source_url": "https://github.com/GordenSun/GordenPPTSkill",
+  "collected_at": "2026-05-30T12:59:17Z",
+  "published_at": null,
+  "summary": "面向中文 PPTX 生成与编辑的 AI 技能。",
+  "key_points": [
+    "Python 项目，描述包含中文 PPTX 模板和非破坏性文本编辑工具。",
+    "将模板、JSON 文本编辑和 python-pptx 构建链路组合为办公自动化 skill。",
+    "329 stars、44 forks、0 open issues，近期仍有更新。"
+  ],
+  "tags": [
+    "agent-skill",
+    "pptx",
+    "office-automation",
+    "python",
+    "document-generation"
+  ],
+  "category": "office_automation",
+  "language": "Python",
+  "importance_score": 7,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 329,
+    "forks": 44,
+    "open_issues": 0,
+    "repository": "GordenSun/GordenPPTSkill",
+    "verification_status": "raw_collected",
+    "score_reason": "垂直办公场景清晰，适合 AI agent 工具化落地；topics 缺失，生态定位需补充核验。"
+  }
+}

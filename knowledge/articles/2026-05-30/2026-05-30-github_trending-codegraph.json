@@ -1,0 +1,38 @@
+{
+  "id": "2026-05-30-github-trending-codegraph",
+  "title": "colbymchenry / codegraph",
+  "source": "github_trending",
+  "source_url": "https://github.com/colbymchenry/codegraph",
+  "collected_at": "2026-05-30T00:00:00Z",
+  "published_at": null,
+  "summary": "codegraph 面向 AI 编程中的代码上下文问题，通过本地预索引代码知识图谱减少 token 消耗和工具调用次数。",
+  "key_points": [
+    "明确针对 Claude Code、Codex、Gemini、Cursor、OpenCode 等 Agent 工具。",
+    "本地预索引路线有助于减少重复扫描代码库的成本。",
+    "以降低 token 消耗和工具调用为目标，直接对应 AI 编程实践中的效率问题。",
+    "与 Understand-Anything 方向相近，反映代码图谱成为本周热门主题。"
+  ],
+  "tags": [
+    "agent",
+    "codegraph",
+    "developer-tools",
+    "token-optimization",
+    "llm"
+  ],
+  "category": "code_understanding",
+  "language": "TypeScript",
+  "importance_score": 8,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 33715,
+    "forks": 2049,
+    "stars_this_week": 17309,
+    "repository": "colbymchenry/codegraph",
+    "verification_status": "verified",
+    "score_reason": "项目对 AI 编程实践有直接帮助，尤其适合大型代码库和 Agent 工作流；仍需观察差异化和成熟度。"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-05-30-github-trending-taste-skill",
+  "title": "Leonxlnx / taste-skill",
+  "source": "github_trending",
+  "source_url": "https://github.com/Leonxlnx/taste-skill",
+  "collected_at": "2026-05-30T00:00:00Z",
+  "published_at": null,
+  "summary": "taste-skill 是一个用于约束 AI 输出风格和审美的 skill 文件，目标是减少泛化、乏味和模板化表达。",
+  "key_points": [
+    "聚焦 AI 输出质量和风格控制，是当前 Agent 使用中的真实痛点。",
+    "以 skill 文件形式交付，轻量、易传播、容易集成到现有工具链。",
+    "不属于底层模型或框架，但对日常 AI 协作体验可能有直接改善。",
+    "项目价值依赖规则质量和适用场景，容易出现主观性强的问题。"
+  ],
+  "tags": [
+    "prompting",
+    "ai-writing",
+    "skill",
+    "agent",
+    "content-quality"
+  ],
+  "category": "ai_writing",
+  "language": "Shell",
+  "importance_score": 6,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 28586,
+    "forks": 2116,
+    "stars_this_week": 8999,
+    "repository": "Leonxlnx/taste-skill",
+    "verification_status": "verified",
+    "score_reason": "项目有趣且实用，反映 AI 使用体验层面的需求，但技术壁垒和长期影响有限。"
+  }
+}

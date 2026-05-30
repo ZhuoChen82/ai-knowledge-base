@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-30-github-trending-uditakhourii-adhd",
+  "title": "UditAkhourii / adhd",
+  "source": "github_trending",
+  "source_url": "https://github.com/UditAkhourii/adhd",
+  "collected_at": "2026-05-30T12:59:17Z",
+  "published_at": null,
+  "summary": "为编码代理提供多分支思考与剪枝技能。",
+  "key_points": [
+    "topics 包含 tree-of-thought、chain-of-thought、llm-tools、prompt-engineering。",
+    "TypeScript 实现，定位为 Claude 与 Codex 可用的 coding-agent skill。",
+    "547 stars、26 forks、15 open issues，近期仍有 push。"
+  ],
+  "tags": [
+    "agent-skill",
+    "tree-of-thought",
+    "prompt-engineering",
+    "typescript",
+    "coding-agents"
+  ],
+  "category": "agent_skill",
+  "language": "TypeScript",
+  "importance_score": 7,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 547,
+    "forks": 26,
+    "open_issues": 15,
+    "repository": "UditAkhourii/adhd",
+    "verification_status": "raw_collected",
+    "score_reason": "将复杂问题探索流程封装为 agent skill，具备启发性和实用性；效果依赖任务类型，需实测验证。"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-30-github-trending-edmicho-mm-probe-kit",
+  "title": "edmicho / mm-probe-kit",
+  "source": "github_trending",
+  "source_url": "https://github.com/edmicho/mm-probe-kit",
+  "collected_at": "2026-05-30T12:59:17Z",
+  "published_at": null,
+  "summary": "轻量多模态模型 probing 工具包。",
+  "key_points": [
+    "Python 项目，描述强调 small、hackable toolkit。",
+    "214 stars，forks、issues、时间字段缺失，待补充核验。",
+    "面向多模态模型行为探测，比资料集合更接近工程工具。"
+  ],
+  "tags": [
+    "multimodal",
+    "probing",
+    "model-evaluation",
+    "python",
+    "research-tools"
+  ],
+  "category": "model_evaluation",
+  "language": "Python",
+  "importance_score": 6,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 214,
+    "forks": null,
+    "open_issues": null,
+    "repository": "edmicho/mm-probe-kit",
+    "verification_status": "needs_enrichment",
+    "score_reason": "适合研究与诊断场景，但缺少 topics 和维护字段，需补充 README 与示例验证。"
+  }
+}

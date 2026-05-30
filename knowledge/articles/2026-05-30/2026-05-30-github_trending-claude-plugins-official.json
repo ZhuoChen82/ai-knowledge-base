@@ -1,0 +1,38 @@
+{
+  "id": "2026-05-30-github-trending-claude-plugins-official",
+  "title": "anthropics / claude-plugins-official",
+  "source": "github_trending",
+  "source_url": "https://github.com/anthropics/claude-plugins-official",
+  "collected_at": "2026-05-30T00:00:00Z",
+  "published_at": null,
+  "summary": "claude-plugins-official 是 Anthropic 官方维护的 Claude Code 插件目录，用于收录其认可的插件。",
+  "key_points": [
+    "官方维护，具备较强生态权威性。",
+    "插件目录有助于 Claude Code 用户发现和复用扩展能力。",
+    "反映 AI 编程工具正在从单一应用走向插件化生态。",
+    "本身更偏目录和生态索引，技术创新性取决于收录插件质量。"
+  ],
+  "tags": [
+    "claude",
+    "plugins",
+    "developer-tools",
+    "agent",
+    "ecosystem"
+  ],
+  "category": "plugin_ecosystem",
+  "language": "Python",
+  "importance_score": 8,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 28647,
+    "forks": 3057,
+    "stars_this_week": 4858,
+    "repository": "anthropics/claude-plugins-official",
+    "verification_status": "verified",
+    "score_reason": "作为官方插件目录，它对 Claude Code 生态发展有直接参考价值；虽然不是单个技术突破，但生态信号强。"
+  }
+}

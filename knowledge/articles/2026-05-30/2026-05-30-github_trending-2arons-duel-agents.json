@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-30-github-trending-2arons-duel-agents",
+  "title": "2aronS / Duel-Agents",
+  "source": "github_trending",
+  "source_url": "https://github.com/2aronS/Duel-Agents",
+  "collected_at": "2026-05-30T12:59:17Z",
+  "published_at": null,
+  "summary": "提供 Agent 的 CLI、SDK 与 IDE 集成入口。",
+  "key_points": [
+    "topics 包含 cli、sdk、cursor、openai-compatible、openclaw。",
+    "TypeScript 项目，描述覆盖 CLI、SDK 和 IDE plugins。",
+    "427 stars、12 forks、1 open issue，但采集字段显示创建与 push 时间很近。"
+  ],
+  "tags": [
+    "ai-agents",
+    "cli",
+    "sdk",
+    "ide-integration",
+    "typescript"
+  ],
+  "category": "developer_tools",
+  "language": "TypeScript",
+  "importance_score": 6,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 427,
+    "forks": 12,
+    "open_issues": 1,
+    "repository": "2aronS/Duel-Agents",
+    "verification_status": "raw_collected",
+    "score_reason": "入口形态完整但原始信息较少，工程价值需要 README、示例和实际能力进一步核验。"
+  }
+}

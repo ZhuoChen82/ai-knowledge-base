@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-30-github-trending-sitodowubb-spatial-vqa-bench",
+  "title": "sitodowubb / spatial-vqa-bench",
+  "source": "github_trending",
+  "source_url": "https://github.com/sitodowubb/spatial-vqa-bench",
+  "collected_at": "2026-05-30T12:59:17Z",
+  "published_at": null,
+  "summary": "聚焦空间理解的 VQA 评测基准。",
+  "key_points": [
+    "Python 项目，描述为 spatial visual question answering benchmark。",
+    "222 stars，forks、issues、时间字段缺失，待补充核验。",
+    "任务范围聚焦空间 VQA，适合多模态模型能力评测。"
+  ],
+  "tags": [
+    "vqa",
+    "benchmark",
+    "multimodal",
+    "spatial-reasoning",
+    "python"
+  ],
+  "category": "benchmark",
+  "language": "Python",
+  "importance_score": 6,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 222,
+    "forks": null,
+    "open_issues": null,
+    "repository": "sitodowubb/spatial-vqa-bench",
+    "verification_status": "needs_enrichment",
+    "score_reason": "评测方向明确，具备观察价值；数据集规模、指标和基线结果仍需补充验证。"
+  }
+}

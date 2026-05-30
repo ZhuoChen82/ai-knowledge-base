@@ -1,0 +1,38 @@
+{
+  "id": "2026-05-30-github-trending-knowledge-work-plugins",
+  "title": "anthropics / knowledge-work-plugins",
+  "source": "github_trending",
+  "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+  "collected_at": "2026-05-30T00:00:00Z",
+  "published_at": null,
+  "summary": "knowledge-work-plugins 是 Anthropic 面向知识工作场景开源的插件集合，主要服务 Claude Cowork 相关工作流。",
+  "key_points": [
+    "由 Anthropic 维护，生态信号较强。",
+    "聚焦知识工作而非单纯聊天，体现 Agent 产品化方向。",
+    "插件集合形式有利于沉淀可复用工作流。",
+    "具体价值取决于 Claude Cowork 的使用场景和插件成熟度。"
+  ],
+  "tags": [
+    "claude",
+    "plugins",
+    "knowledge-work",
+    "agent",
+    "workflow"
+  ],
+  "category": "knowledge_work",
+  "language": "Python",
+  "importance_score": 8,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 18117,
+    "forks": 2133,
+    "stars_this_week": 5586,
+    "repository": "anthropics/knowledge-work-plugins",
+    "verification_status": "verified",
+    "score_reason": "该项目来自核心模型厂商，且指向知识工作插件生态，对 Agent 产品形态有较强参考价值。"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-30-github-trending-fxyz666-logicpipe",
+  "title": "fxyz666 / LogicPipe",
+  "source": "github_trending",
+  "source_url": "https://github.com/fxyz666/LogicPipe",
+  "collected_at": "2026-05-30T12:59:17Z",
+  "published_at": null,
+  "summary": "边缘多设备协同 LLM 推理系统。",
+  "key_points": [
+    "Python 项目，描述覆盖离线管线规划、分布式 stage loading 和 scheduling。",
+    "明确提到 KV cache reuse，指向推理性能与资源利用优化。",
+    "195 stars、29 forks、0 open issues，创建和更新时间都很新。"
+  ],
+  "tags": [
+    "llm-inference",
+    "edge-ai",
+    "distributed-inference",
+    "kv-cache",
+    "python"
+  ],
+  "category": "llm_inference",
+  "language": "Python",
+  "importance_score": 8,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 195,
+    "forks": 29,
+    "open_issues": 0,
+    "repository": "fxyz666/LogicPipe",
+    "verification_status": "raw_collected",
+    "score_reason": "直接触及边缘 LLM 推理部署难题，系统问题明确；仍需验证性能数据与硬件适配范围。"
+  }
+}

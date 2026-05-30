@@ -1,0 +1,38 @@
+{
+  "id": "2026-05-30-github-trending-moneyprinterturbo",
+  "title": "harry0703 / MoneyPrinterTurbo",
+  "source": "github_trending",
+  "source_url": "https://github.com/harry0703/MoneyPrinterTurbo",
+  "collected_at": "2026-05-30T00:00:00Z",
+  "published_at": null,
+  "summary": "MoneyPrinterTurbo 利用 AI 大模型自动生成高清短视频，覆盖 AIGC 视频生产链路。",
+  "key_points": [
+    "面向短视频自动生成，应用场景清晰且需求强烈。",
+    "项目总 stars 和 forks 都很高，说明已有较大用户基础。",
+    "体现 AI 从文本生成扩展到视频内容流水线的趋势。",
+    "可能涉及版权、内容真实性和平台规则风险，后续整理时需要保守表述。"
+  ],
+  "tags": [
+    "aigc",
+    "video-generation",
+    "automation",
+    "content-creation",
+    "python"
+  ],
+  "category": "aigc_video",
+  "language": "Python",
+  "importance_score": 7,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 70734,
+    "forks": 10188,
+    "stars_this_week": 11147,
+    "repository": "harry0703/MoneyPrinterTurbo",
+    "verification_status": "verified",
+    "score_reason": "项目有明确实用价值，适合 AIGC 内容生产场景，但技术方向并不新，且潜在合规风险较高。"
+  }
+}

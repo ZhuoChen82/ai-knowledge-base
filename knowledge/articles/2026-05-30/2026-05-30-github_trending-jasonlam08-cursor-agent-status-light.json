@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-30-github-trending-jasonlam08-cursor-agent-status-light",
+  "title": "JasonLam08 / cursor_agent_status_light",
+  "source": "github_trending",
+  "source_url": "https://github.com/JasonLam08/cursor_agent_status_light",
+  "collected_at": "2026-05-30T12:59:17Z",
+  "published_at": null,
+  "summary": "用 ESP32 灯显示 Cursor Agent 状态。",
+  "key_points": [
+    "C++ 项目，描述包含 BLE-powered ESP32-C3 status light。",
+    "将 Cursor Agent 的状态映射到实体硬件提醒。",
+    "173 stars、23 forks、0 open issues，场景有趣但应用面较窄。"
+  ],
+  "tags": [
+    "cursor",
+    "hardware",
+    "esp32",
+    "ble",
+    "agent-ux"
+  ],
+  "category": "agent_ux",
+  "language": "C++",
+  "importance_score": 5,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 173,
+    "forks": 23,
+    "open_issues": 0,
+    "repository": "JasonLam08/cursor_agent_status_light",
+    "verification_status": "raw_collected",
+    "score_reason": "展示 AI 编码代理状态外设化的创意，但更偏周边工具，通用工程影响有限。"
+  }
+}

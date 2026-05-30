@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-30-github-trending-stop-slop",
+  "title": "hardikpandya / stop-slop",
+  "source": "github_trending",
+  "source_url": "https://github.com/hardikpandya/stop-slop",
+  "collected_at": "2026-05-30T00:00:00Z",
+  "published_at": null,
+  "summary": "stop-slop 是一个用于减少 AI 写作痕迹、提升文本自然度的 skill 文件。",
+  "key_points": [
+    "针对 AI 文本常见的模板化和机械感问题。",
+    "以 skill 形式提供，部署和复用门槛较低。",
+    "对内容创作、文档写作和 Agent 输出体验有一定帮助。",
+    "技术深度有限，且效果高度依赖具体提示词和使用场景。"
+  ],
+  "tags": [
+    "ai-writing",
+    "prompting",
+    "skill",
+    "content-quality"
+  ],
+  "category": "ai_writing",
+  "language": null,
+  "importance_score": 5,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 7152,
+    "forks": 501,
+    "stars_this_week": 3018,
+    "repository": "hardikpandya/stop-slop",
+    "verification_status": "verified",
+    "score_reason": "项目有一定实用性，但更像轻量提示词/skill 实践，影响范围和技术壁垒有限。"
+  }
+}

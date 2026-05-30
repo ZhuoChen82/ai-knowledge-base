@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-30-github-trending-withkynam-vibecode-pro-max-kit",
+  "title": "withkynam / vibecode-pro-max-kit",
+  "source": "github_trending",
+  "source_url": "https://github.com/withkynam/vibecode-pro-max-kit",
+  "collected_at": "2026-05-30T12:59:17Z",
+  "published_at": null,
+  "summary": "规范、记忆与技能化的 AI 编码工作流套件。",
+  "key_points": [
+    "topics 覆盖 ai-coding-assistant、coding-agents、developer-tools、llm、prompt-engineering。",
+    "描述强调 spec-driven、context memory、agents 和 skills，指向可维护编码流程。",
+    "JavaScript 项目，552 stars、137 forks、16 open issues，已有一定使用与反馈迹象。"
+  ],
+  "tags": [
+    "ai-coding-assistant",
+    "agentic",
+    "developer-tools",
+    "llm",
+    "workflow"
+  ],
+  "category": "developer_tools",
+  "language": "JavaScript",
+  "importance_score": 8,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 552,
+    "forks": 137,
+    "open_issues": 16,
+    "repository": "withkynam/vibecode-pro-max-kit",
+    "verification_status": "raw_collected",
+    "score_reason": "直接对应 AI 编码工程化痛点，有较强近期采用价值；需继续观察实际规范质量与长期维护。"
+  }
+}

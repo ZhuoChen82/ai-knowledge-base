@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-30-github-trending-op7418-guizang-social-card-skill",
+  "title": "op7418 / guizang-social-card-skill",
+  "source": "github_trending",
+  "source_url": "https://github.com/op7418/guizang-social-card-skill",
+  "collected_at": "2026-05-30T12:59:17Z",
+  "published_at": null,
+  "summary": "面向 Codex/Claude 的社媒卡片生成技能。",
+  "key_points": [
+    "topics 覆盖 agent-skill、codex、claude-skill、playwright、wechat、xiaohongshu。",
+    "以 HTML 为主，描述中包含 HTML-to-PNG 工作流，适合模板化视觉内容生产。",
+    "1331 stars、149 forks，近期关注度较高。"
+  ],
+  "tags": [
+    "agent-skill",
+    "codex",
+    "claude-code",
+    "image-generation",
+    "social-cards"
+  ],
+  "category": "content_generation",
+  "language": "HTML",
+  "importance_score": 7,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 1331,
+    "forks": 149,
+    "open_issues": 0,
+    "repository": "op7418/guizang-social-card-skill",
+    "verification_status": "raw_collected",
+    "score_reason": "解决明确的 AI 内容生产自动化场景，工程边界清晰；影响面偏垂直，暂不属于基础设施级项目。"
+  }
+}

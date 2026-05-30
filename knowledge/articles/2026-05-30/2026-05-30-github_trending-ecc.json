@@ -1,0 +1,38 @@
+{
+  "id": "2026-05-30-github-trending-ecc",
+  "title": "affaan-m / ECC",
+  "source": "github_trending",
+  "source_url": "https://github.com/affaan-m/ECC",
+  "collected_at": "2026-05-30T00:00:00Z",
+  "published_at": null,
+  "summary": "ECC 面向 Claude Code、Codex、OpenCode、Cursor 等 Agent 工具，提供性能优化、技能、记忆、安全和研究优先开发相关能力。",
+  "key_points": [
+    "覆盖 Agent 性能、技能、记忆和安全等多个关键维度。",
+    "面向多个主流 AI 编程环境，适配范围较广。",
+    "总 stars 和 forks 异常高，显示出极强关注度，但也应进一步核验仓库实际内容质量。",
+    "如果能力真实完整，可能对 Agent 开发流程有明显提升。"
+  ],
+  "tags": [
+    "agent",
+    "developer-tools",
+    "memory",
+    "security",
+    "workflow"
+  ],
+  "category": "agent_tooling",
+  "language": "JavaScript",
+  "importance_score": 8,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 198825,
+    "forks": 30543,
+    "stars_this_week": 10239,
+    "repository": "affaan-m/ECC",
+    "verification_status": "needs_review",
+    "score_reason": "项目覆盖 Agent 工具链的重要问题，热度非常高，潜在影响较大；但描述范围很宽，需要警惕营销化或实际能力不均衡。"
+  }
+}

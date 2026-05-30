@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-30-github-trending-quarqlabs-agent-oss",
+  "title": "quarqlabs / agent-oss",
+  "source": "github_trending",
+  "source_url": "https://github.com/quarqlabs/agent-oss",
+  "collected_at": "2026-05-30T12:59:17Z",
+  "published_at": null,
+  "summary": "记忆原生、证据门控的 Agent 运行时。",
+  "key_points": [
+    "Python 项目，描述强调 recursive evidence-gated cognitive runtime。",
+    "原始 summary 提到混合检索、时间推理、异步学习和工具接口。",
+    "181 stars、16 forks、1 open issue，近期有更新。"
+  ],
+  "tags": [
+    "agent-runtime",
+    "memory",
+    "rag",
+    "cognitive-architecture",
+    "python"
+  ],
+  "category": "agent_framework",
+  "language": "Python",
+  "importance_score": 7,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 181,
+    "forks": 16,
+    "open_issues": 1,
+    "repository": "quarqlabs/agent-oss",
+    "verification_status": "raw_collected",
+    "score_reason": "围绕 Agent 记忆与证据约束提出明确架构主题，但概念较强，需核验实现深度。"
+  }
+}

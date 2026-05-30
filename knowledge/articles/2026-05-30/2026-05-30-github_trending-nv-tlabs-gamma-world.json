@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-30-github-trending-nv-tlabs-gamma-world",
+  "title": "nv-tlabs / Gamma-World",
+  "source": "github_trending",
+  "source_url": "https://github.com/nv-tlabs/Gamma-World",
+  "collected_at": "2026-05-30T12:59:17Z",
+  "published_at": null,
+  "summary": "多智能体生成式世界建模研究实现。",
+  "key_points": [
+    "topics 包含 multi-agent、worldmodel、robotics、video-game、aigc。",
+    "描述指向 Generative Multi-Agent World Modeling Beyond Two Players。",
+    "321 stars、2 forks、1 open issue，language 字段缺失，待补充核验。"
+  ],
+  "tags": [
+    "multi-agent",
+    "world-model",
+    "robotics",
+    "simulation",
+    "research"
+  ],
+  "category": "research",
+  "language": null,
+  "importance_score": 7,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 321,
+    "forks": 2,
+    "open_issues": 1,
+    "repository": "nv-tlabs/Gamma-World",
+    "verification_status": "needs_enrichment",
+    "score_reason": "研究方向新且与多智能体仿真相关，但工程采用价值取决于论文、代码完整度和复现实验。"
+  }
+}

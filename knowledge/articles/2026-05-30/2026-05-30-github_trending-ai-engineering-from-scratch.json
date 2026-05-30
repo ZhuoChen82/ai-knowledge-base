@@ -1,0 +1,38 @@
+{
+  "id": "2026-05-30-github-trending-ai-engineering-from-scratch",
+  "title": "rohitg00 / ai-engineering-from-scratch",
+  "source": "github_trending",
+  "source_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+  "collected_at": "2026-05-30T00:00:00Z",
+  "published_at": null,
+  "summary": "ai-engineering-from-scratch 是面向 AI 工程实践的学习型资源库，强调从学习、实现到交付的完整路径。",
+  "key_points": [
+    "覆盖 AI 工程从基础到实践的学习链路，适合系统入门。",
+    "以工程实现为导向，区别于只讲概念或论文的资料集合。",
+    "Python 生态友好，便于学习者直接实验和复现。",
+    "本周热度高，说明 AI 工程化学习需求仍在快速增长。"
+  ],
+  "tags": [
+    "ai-engineering",
+    "learning",
+    "python",
+    "llm",
+    "education"
+  ],
+  "category": "ai_engineering",
+  "language": "Python",
+  "importance_score": 7,
+  "status": "draft",
+  "distribution": {
+    "telegram": "pending",
+    "feishu": "pending"
+  },
+  "metadata": {
+    "stars": 24826,
+    "forks": 4028,
+    "stars_this_week": 13139,
+    "repository": "rohitg00/ai-engineering-from-scratch",
+    "verification_status": "verified",
+    "score_reason": "对学习者和转向 AI 工程的开发者直接有帮助，但更偏教育资源，短期内改变技术格局的可能性有限。"
+  }
+}
